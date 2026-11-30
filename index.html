@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daremark · Studio Merchandise for Teams, Clients &amp; Events</title>
+<!-- Google Fonts: Space Grotesk & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Forms & Container-Queries -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Custom Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F8F7F4',
+            canvas: '#FAF9F6',
+            charcoal: '#141414',
+            hairline: '#E5E3DD',
+            'hairline-dark': '#2B2B2B',
+            'coral-accent': '#E85D2A',
+            'coral-hover': '#cf4d1d',
+            'muted-stone': '#757470',
+            'light-card': '#FFFFFF',
+            'card-border': '#ECEAE4',
+            'dark-surface': '#1C1C1C'
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+<!-- Styles for Custom Architectural Tweaks -->
+<style data-purpose="base-styling">
+    body {
+      background-color: #F8F7F4;
+      color: #141414;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-editorial {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.03em;
+    }
+    .ghost-num {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.05em;
+      line-height: 0.8;
+      pointer-events: none;
+    }
+    /* Hide scrollbars for clean carousel preview */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-charcoal selection:bg-coral-accent selection:text-white relative">
+<!-- BEGIN: AnnouncementBar -->
+<aside class="bg-charcoal text-alabaster text-xs py-2 px-4 transition-all duration-300 relative border-b border-hairline-dark z-50" id="announcement-bar">
+<div class="max-w-7xl mx-auto flex items-center justify-between text-center">
+<div class="flex-1 font-medium tracking-wide">
+<span class="text-coral-accent uppercase font-semibold mr-2 tracking-wider text-[10px] bg-white/10 px-2 py-0.5 rounded">Offer</span>
+        Get Up to 40% OFF New-Season Styles — <span class="underline underline-offset-4 cursor-pointer hover:text-coral-accent">MEN</span> | <span class="underline underline-offset-4 cursor-pointer hover:text-coral-accent">WOMEN</span> · Limited time only.
+      </div>
+<button aria-label="Dismiss banner" class="text-alabaster/70 hover:text-white p-1 text-sm leading-none focus:outline-none" onclick="document.getElementById('announcement-bar').style.display='none'">
+        ×
+      </button>
+</div>
+</aside>
+<!-- END: AnnouncementBar -->
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 bg-alabaster/90 backdrop-blur-md z-40 border-b border-hairline transition-colors">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<!-- Studio Logo & Sub-mark -->
+<div class="flex items-center gap-6">
+<a class="flex flex-col" href="#">
+<span class="font-editorial text-2xl sm:text-3xl font-bold tracking-tighter text-charcoal leading-none">
+              DAREMARK<span class="text-coral-accent">.</span>
+</span>
+<span class="text-[9px] uppercase tracking-[0.25em] text-muted-stone font-semibold mt-1">Berlin Studio · Est. 2026</span>
+</a>
+</div>
+<!-- Center Navigation -->
+<nav class="hidden xl:flex items-center space-x-7 text-xs font-medium uppercase tracking-wider text-charcoal/80">
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#new-arrivals">Gift &amp; Event Packs</a>
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#merchandise-grid">Apparels</a>
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#merchandise-grid">Bags &amp; Carriers</a>
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#merchandise-grid">Drinkware &amp; Sips</a>
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#merchandise-grid">Work &amp; Tech Essentials</a>
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#culture">Eco-Forward</a>
+<a class="hover:text-coral-accent transition-colors relative py-2" href="#merchandise-grid">Accessories</a>
+</nav>
+<!-- Header Actions: Search, Sales CTA, Cart -->
+<div class="flex items-center space-x-4">
+<!-- Expandable Search Bar Container -->
+<div class="relative hidden sm:block">
+<input class="w-36 md:w-48 pl-8 pr-3 py-1.5 text-xs bg-white border border-hairline rounded-full focus:outline-none focus:w-60 focus:border-charcoal transition-all placeholder:text-muted-stone" placeholder="Search blanks, packs..." type="text"/>
+<svg class="w-3.5 h-3.5 absolute left-2.5 top-2.5 text-muted-stone pointer-events-none" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Currency/Lang Pill -->
+<span class="hidden md:inline-block text-[11px] font-semibold text-muted-stone border border-hairline px-2.5 py-1 rounded-full uppercase tracking-wider bg-white">
+            DE · EUR €
+          </span>
+<!-- "Talk to Sales" Primary Trigger -->
+<button class="hidden lg:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold uppercase tracking-wider text-charcoal border border-charcoal/30 rounded-full hover:border-charcoal hover:bg-charcoal hover:text-white transition-all" onclick="toggleSalesModal(true)">
+            Talk to Sales
+          </button>
+<!-- Shopping Bag Button -->
+<button aria-label="Shopping Bag" class="relative p-2 text-charcoal hover:text-coral-accent transition-colors">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+<span class="absolute top-1 right-0 text-[10px] font-bold bg-coral-accent text-white rounded-full w-4 h-4 flex items-center justify-center">0</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: Section01Hero -->
+<section class="relative pt-12 pb-20 md:py-24 border-b border-hairline overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Top Micro-tag Hierarchy -->
+<div class="flex items-center space-x-3 mb-6">
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">01 / CUSTOM BRANDING PARTNER</span>
+<span class="w-12 h-px bg-coral-accent/40"></span>
+<span class="text-xs font-medium tracking-wider text-muted-stone uppercase">High-Utility Corporate Goods</span>
+</div>
+<!-- Main Hero Headline Block -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-start">
+<div class="lg:col-span-7 space-y-6">
+<p class="font-editorial text-xs md:text-sm font-semibold tracking-widest text-muted-stone uppercase">
+            YOUR BRAND. YOUR MARK.
+          </p>
+<h1 class="font-editorial text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-charcoal leading-[1.02]">
+            Custom branded <br/>
+<span class="italic font-light">merchandise</span> that <br/>
+            gets <span class="underline decoration-coral-accent decoration-4 underline-offset-8">remembered.</span>
+</h1>
+<p class="text-base sm:text-lg text-charcoal/80 max-w-xl font-normal leading-relaxed pt-2">
+            Welcome to Daremark — your destination for custom branding, branded apparel, and durable promotional products across Europe. We transform everyday items into meaningful brand touchpoints that resonate, inspire, and endure.
+          </p>
+<!-- Dual Call to Actions -->
+<div class="pt-4 flex flex-wrap items-center gap-4">
+<button class="px-8 py-4 bg-coral-accent text-white text-sm font-semibold uppercase tracking-wider rounded hover:bg-coral-hover transition-colors shadow-sm flex items-center group" onclick="toggleSalesModal(true)">
+<span>Start a Project</span>
+<svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<a class="px-8 py-4 bg-white border border-charcoal/30 text-charcoal text-sm font-semibold uppercase tracking-wider rounded hover:border-charcoal hover:bg-charcoal hover:text-white transition-all" href="#new-arrivals">
+              Explore Collections
+            </a>
+</div>
+<!-- Proof Metrics Bar -->
+<div class="pt-10 grid grid-cols-3 gap-6 border-t border-hairline max-w-lg">
+<div>
+<p class="font-editorial text-2xl font-bold text-charcoal">500+</p>
+<p class="text-xs text-muted-stone uppercase tracking-wider mt-1">Teams Equipped</p>
+</div>
+<div>
+<p class="font-editorial text-2xl font-bold text-charcoal">100%</p>
+<p class="text-xs text-muted-stone uppercase tracking-wider mt-1">Organic Cotton Options</p>
+</div>
+<div>
+<p class="font-editorial text-2xl font-bold text-charcoal">48h</p>
+<p class="text-xs text-muted-stone uppercase tracking-wider mt-1">Design Mockups</p>
+</div>
+</div>
+</div>
+<!-- Editorial Merch Visual Showcase -->
+<div class="lg:col-span-5 relative">
+<!-- Merch Composition Visual Box -->
+<div class="relative bg-white border border-hairline p-4 sm:p-6 rounded-lg shadow-sm">
+<div class="aspect-[4/5] bg-stone-100 rounded overflow-hidden relative group">
+<!-- Provided Flat-lay Image Reference -->
+<img alt="Daremark Editorial Studio Merchandise Presentation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWCUdcgJGaxaTgWwbA6NVI84oP1iMK6PLsjj8tihHXhIDPJAAh141niMN4rNVlFkx-ncf_BEpdxGD3daTVsjgeuOGqyRNjIn1aMxamIwLkeFOj5mmp-gYSLrYSCaZTT9D87gyts2oi8LErtUWYTPOzeE1b0N-ANTW0I8f3dAkZVUDJCz7zaOIFqXWVm15Wtf5hArrNnxzpYBoH9B_PHFreGyWfHyZtcJnGYwhy5Ug"/>
+<!-- Subtle Studio Watermark Badge -->
+<div class="absolute top-4 right-4 bg-charcoal/90 text-alabaster text-[10px] font-mono uppercase tracking-widest px-3 py-1.5 backdrop-blur-sm rounded">
+                DAREMARK · STUDIO ARCHIVE
+              </div>
+<!-- Lower Floating Card Overlay -->
+<div class="absolute bottom-4 left-4 right-4 bg-charcoal/95 text-alabaster p-4 rounded shadow-xl backdrop-blur-md border border-white/10">
+<div class="flex items-center justify-between">
+<div>
+<span class="text-[10px] text-coral-accent uppercase tracking-widest font-mono">Curated Blanks</span>
+<p class="font-editorial text-sm font-bold text-white">Made for your brand.</p>
+</div>
+<span class="text-xs text-alabaster/70 font-mono">EST. 2026</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Offset Hairline Card -->
+<div class="absolute -bottom-4 -left-4 w-28 h-28 border border-coral-accent/30 -z-10 rounded"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section01Hero -->
+<!-- BEGIN: SectionANewArrivals -->
+<section class="py-20 bg-white border-b border-hairline" id="new-arrivals">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-hairline pb-6">
+<div>
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">01 / NEW ARRIVALS</span>
+<h2 class="font-editorial text-3xl sm:text-4xl font-bold tracking-tight text-charcoal mt-1">
+            Fresh blanks ready for your insignia.
+          </h2>
+<p class="text-muted-stone text-sm mt-1">Sustainable materials, verified European milling, zero inventory fluff.</p>
+</div>
+<!-- Carousel navigation simulation -->
+<div class="flex items-center space-x-3 mt-4 md:mt-0">
+<button aria-label="Previous Slide" class="w-10 h-10 rounded-full border border-hairline hover:border-charcoal flex items-center justify-center transition-colors">
+<svg class="w-4 h-4 text-charcoal" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<button aria-label="Next Slide" class="w-10 h-10 rounded-full border border-hairline hover:border-charcoal flex items-center justify-center transition-colors">
+<svg class="w-4 h-4 text-charcoal" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+<!-- 8 Complete Product Cards Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+<!-- Product 1 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Coffee notebook KOPI A5" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK-_6m-DFWMGsT3K39ClOri5rMd30kZ8caI3rAwON3nW6jkSZhswgigXlnGlLSe8CWphFmu9GWvTFMXsQpel8FABmhqWfc7fiLR6IoNUGbX0J19Q3H4xTWbAqgsx9rbXr51HNYM5PcgzBJhbzC_JuFdxujtHPy8blfY3lebou9eaIYWZt9_CiBZq1uYHT8xC9K2GlaEcMmPPKxXf9Yk0TQQTiSX9lLi34DkBor0lo"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Stationery</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">Work &amp; Office</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Coffee notebook KOPI A5</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 2.74 €</p>
+</div>
+<!-- Product 2 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Drawstring Bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU5LOBA3T4dZseKYauMYdzE5_jNCty3p8BHCJJ9abSZtIzeRkQaWp01Rt-0p_mnm52nnlKJW5Pp_HTBGjIFL4uGUxmSwwfs5HsPt7QP-p5KGOUxH5wo4D6iV89rCbfYwF2P6ip0b7AyBAvWiQC0ZCNRzJVTITwJ0A6hoWZxvXQdCdO51xJ0j5IrKlU578LGTCa__X-b66dnileKjx7Dbio0sEpS9C1Z1tZHLr6DTk"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Bags &amp; Carriers</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">100% Organic Canvas</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Drawstring Bag</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 2.56 €</p>
+</div>
+<!-- Product 3 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Organizer Bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5Edm1Npb1UOMi7d4seEnGwC9Y1rRy5YHJbzfpsI8WEwG3BF_TfKi-uVgDkjVC1Ixkg1h_FL3rGD945bOd0O0QB4FOmXXbga9XKd8vki359ZQzliPTUFsENa__Mj5JyFQrTVItVV1wzbA8ZcuF1afp3gzqwO_ilPm831v1N6k2nG2y00MtR82ORH8DC0oR9nZ_c4atu_0Hlx75Qh1HazlScQPJQozusYrfXWzuCgI"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Accessories</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">Tech Gear</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Organizer Bag</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 4.12 €</p>
+</div>
+<!-- Product 4 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Polo T-shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ7oDlZTFGW4Csp9FUc-g7qGu-mh1urrfaUqzducQhSfK-8FLkCL_SlcNYT-uurl54y9_ENl9UkTanyqdPFX8V4Vr7g6K6tmPIP8Bg1sAzlRL2O7gWpeIogyT9_zxtrh1QWkeIE_9W2wvL52PtQ9Pa1fpNtpKZB4HCX4UKWWBOy_BMp2d9ije9LPUayGjGpqbH_F_WgU3OIhdNFqYDaCbHlWoLDazZRkNFKcQmtoo"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-coral-accent text-white px-2 py-0.5 rounded">Popular</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">Apparel &amp; Merch</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Polo T-shirt</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 9.85 €</p>
+</div>
+<!-- Product 5 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Oversized T-shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeSzJW1ibq7_UWK5uxA3-OttQuuZy9IBGd5GLuqBGS-wCTqFDHnX3bCmRNRxJN7X7Z1BU-SFs4TFQaxpCATwnoH-psjVxHwB8PaBBfZLBLe-VDeLRaqnrVZfeY6qUg7bxL7IWXjwG4-1UiEPjIk5_-EyyJKcOwd8z-OCc8kpxZCah_4jyv0pzqU6aOLW4m68cQUBIHGhBrpSZyRDn8qe35MJOlBIXGsrjRohlruEA"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Heavyweight</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">Apparel</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Oversized T-shirt</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 8.77 €</p>
+</div>
+<!-- Product 6 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Half-Zip Sweatshirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDldxHtrtYPfDQrVsoUBhJ64nv1lDjr7YIfYHd02abI8PxgkUiqMppVO3FcuBPaSNyUKIOBvIjSJmlndGY8DCAu1EyFUVMzJRi4CqpCElUv2aeXaDD4-HZ_zCd2kT4j-u3kpTFMjkj4jqfr_GbNb9QYV9oeHZoA1cJ65SUADZLg53iXKb5bJ7-4cGam-hVx-QKmVoAo1XIANBoAlm6vSl_Y_efsZ5ThbNZ8_vt0Wl0"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Knitwear</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">Quarter Zip</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Half-Zip Sweatshirt</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 18.21 €</p>
+</div>
+<!-- Product 7 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Oversized Hoodie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPg3nd2xr4tsP1uR5KDZ5QWPoFq0UFRRRO7IQfANBpRiFp-_h54gp8aB1jlYEkgSgB2mxTfiJxKB49msplMdgNkXfeUJd7cWrLc9ngVCaSCHCyIbuDKoqkPZva7GGpZsnjIYe1IpfXCAl8kQHHXB6eGmF_ZWtxT71iTWIO6OxL5Ja0d6Q9LkFT7f6BC8tH2NnUJRCS8Q4tgiecyVtP_yYu2q9BS-krpUyrEwyKVyg"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Fleeces</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">French Terry</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Oversized Hoodie</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 21.03 €</p>
+</div>
+<!-- Product 8 -->
+<div class="group border border-hairline p-3 sm:p-4 rounded-lg bg-alabaster/40 hover:bg-white hover:border-charcoal transition-all">
+<div class="aspect-square bg-white rounded overflow-hidden relative mb-3 border border-hairline/60">
+<img alt="Classic Hoodie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS8h48WkegHK9rVLbE0OBDvfIFROGaporRA5X40U4Zj4kgA8vI7_DnnWXAVHD3YdrAnf4Jhu78_JoXWfDyQyZexVFU0Heg2HQitbePx9WNAEPghWsf57SkS_RM4aEzZK3yyyn5xk5FSPLTc2vvsmLTWPRg1IAvtMrNW1r5o1YrfCWfFCvMCz10iuSi-YsFaWswlyp9Vt0VejwpjM4PShRKLZXhUBg-hZE1bLf7BeY"/>
+<span class="absolute top-2 left-2 text-[9px] font-semibold uppercase bg-charcoal text-alabaster px-2 py-0.5 rounded">Bestseller</span>
+</div>
+<p class="text-[10px] text-muted-stone uppercase font-mono">Everyday Uniform</p>
+<h3 class="font-editorial text-sm font-bold text-charcoal group-hover:text-coral-accent transition-colors">Classic Hoodie</h3>
+<p class="text-xs text-coral-accent font-semibold mt-1">Starting from 17.63 €</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: SectionANewArrivals -->
+<!-- BEGIN: Section07OurPromise -->
+<section class="py-24 border-b border-hairline bg-alabaster">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Split Heading and Explanation -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16">
+<div class="lg:col-span-6">
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">07 / OUR PROMISE</span>
+<h2 class="font-editorial text-4xl sm:text-5xl font-bold tracking-tight text-charcoal mt-2">
+            Why Choose <br/><span class="italic font-light">Daremark.</span>
+</h2>
+</div>
+<div class="lg:col-span-6 space-y-4 lg:pt-4">
+<p class="text-charcoal/80 text-base leading-relaxed">
+            We deliver personalized branded merchandise and corporate gifts built for businesses that care about quality, customization, and sustainability.
+          </p>
+<div>
+<button class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-charcoal border-b-2 border-charcoal hover:border-coral-accent hover:text-coral-accent transition-colors pb-1" onclick="toggleSalesModal(true)">
+              Talk to Sales →
+            </button>
+</div>
+</div>
+</div>
+<!-- 5 Architectural Value Proposition Bento Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
+<!-- Card 01 (Dark prominent highlight) -->
+<div class="bg-charcoal text-alabaster p-6 rounded-lg flex flex-col justify-between min-h-[260px] transition-transform hover:-translate-y-1">
+<div class="flex justify-between items-start">
+<span class="text-coral-accent text-lg">❖</span>
+<span class="font-editorial text-3xl font-bold opacity-30">01</span>
+</div>
+<div>
+<span class="text-[10px] text-alabaster/60 uppercase font-mono tracking-widest">Quality First</span>
+<h3 class="font-editorial text-lg font-bold text-white mt-1">Quality That Speaks</h3>
+<p class="text-xs text-alabaster/70 mt-2 leading-relaxed">
+              High-utility apparel, bags, drinkware, and accessories that reflect your brand’s professionalism on every order.
+            </p>
+</div>
+</div>
+<!-- Card 02 -->
+<div class="bg-white border border-hairline p-6 rounded-lg flex flex-col justify-between min-h-[260px] hover:border-charcoal transition-all">
+<div class="flex justify-between items-start">
+<span class="text-charcoal text-lg">⧉</span>
+<span class="font-editorial text-3xl font-bold text-muted-stone/40">02</span>
+</div>
+<div>
+<span class="text-[10px] text-muted-stone uppercase font-mono tracking-widest">Tailored</span>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-1">Custom Solutions</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Products customized to your brand guidelines, from premium apparel to standout accessories.
+            </p>
+</div>
+</div>
+<!-- Card 03 -->
+<div class="bg-white border border-hairline p-6 rounded-lg flex flex-col justify-between min-h-[260px] hover:border-charcoal transition-all">
+<div class="flex justify-between items-start">
+<span class="text-coral-accent text-lg">✿</span>
+<span class="font-editorial text-3xl font-bold text-muted-stone/40">03</span>
+</div>
+<div>
+<span class="text-[10px] text-muted-stone uppercase font-mono tracking-widest">Eco-Forward</span>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-1">Sustainable &amp; Responsible</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Eco-friendly promotional products and sustainable essentials for marketing with real impact.
+            </p>
+</div>
+</div>
+<!-- Card 04 (Warm light coral tone) -->
+<div class="bg-coral-accent/10 border border-coral-accent/20 p-6 rounded-lg flex flex-col justify-between min-h-[260px] hover:border-coral-accent transition-all">
+<div class="flex justify-between items-start">
+<span class="text-coral-accent text-lg">▣</span>
+<span class="font-editorial text-3xl font-bold text-coral-accent/40">04</span>
+</div>
+<div>
+<span class="text-[10px] text-coral-accent font-mono uppercase tracking-widest">Volume Ready</span>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-1">Reliable Bulk Orders</h3>
+<p class="text-xs text-charcoal/70 mt-2 leading-relaxed">
+              High-volume discounts, gifts, and promotional items delivered without sacrificing quality.
+            </p>
+</div>
+</div>
+<!-- Card 05 -->
+<div class="bg-white border border-hairline p-6 rounded-lg flex flex-col justify-between min-h-[260px] hover:border-charcoal transition-all">
+<div class="flex justify-between items-start">
+<span class="text-charcoal text-lg">↗</span>
+<span class="font-editorial text-3xl font-bold text-muted-stone/40">05</span>
+</div>
+<div>
+<span class="text-[10px] text-muted-stone uppercase font-mono tracking-widest">Always Human</span>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-1">Exceptional Service</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Transparent collaboration from consultation through European fulfillment.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section07OurPromise -->
+<!-- BEGIN: Section02AboutDaremark -->
+<section class="py-24 bg-white border-b border-hairline">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Studio Image Composition -->
+<div class="lg:col-span-6 relative">
+<div class="relative bg-alabaster p-4 border border-hairline rounded-lg">
+<div class="aspect-[4/3] rounded overflow-hidden relative">
+<img alt="Daremark Craftsman Studio and Materials" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOclOxus2qa48KfIiZu0SqFndGRHHwt0Fuf6xZ229H_ZCXN95cFt63zWkPd3BPvnsAFlJUUSqPRGLAfbESUq-7OVf9yjJ13fFBSZsqfQFU8N-3v8VjuXFHPbGnVHvHRgS22M2RFL192-XQoDfh2rTwDhsy_5Jd4bmG3Y-7Aa3Mw951ivnAcBM-NhYhf3a3ny9WplsW-qR6FF_0WZ2Mon-mrQ0eZxx2wLb3otVIvCU"/>
+<div class="absolute inset-0 bg-charcoal/20"></div>
+<div class="absolute bottom-6 left-6 bg-charcoal text-alabaster p-4 rounded shadow-lg max-w-xs border border-hairline-dark">
+<span class="text-[9px] uppercase tracking-wider text-coral-accent font-mono block">Our Standard</span>
+<p class="font-editorial text-base font-bold">Designed to be remembered.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Editorial Narrative & Rows -->
+<div class="lg:col-span-6 space-y-8">
+<div>
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">02 / ABOUT DAREMARK</span>
+<h2 class="font-editorial text-3xl sm:text-5xl font-bold tracking-tight text-charcoal mt-2">
+              We make brands <br/><span class="italic font-light text-coral-accent">tangible.</span>
+</h2>
+<p class="text-charcoal/80 text-base leading-relaxed mt-4">
+              Whether you're a startup or an established brand, our store makes it easy to create, customize, and ship Daremark-branded merchandise that makes a real difference.
+            </p>
+</div>
+<!-- Feature Rows with Hairline Dividers -->
+<div class="border-t border-hairline divide-y divide-hairline">
+<div class="py-5 flex items-start space-x-6">
+<span class="font-editorial text-lg font-bold text-coral-accent">01</span>
+<div>
+<h3 class="font-editorial text-base font-bold text-charcoal">Premium Materials</h3>
+<p class="text-xs text-muted-stone mt-1">Shop branded apparel and merchandise made with quality fabrics and finishes.</p>
+</div>
+</div>
+<div class="py-5 flex items-start space-x-6">
+<span class="font-editorial text-lg font-bold text-coral-accent">02</span>
+<div>
+<h3 class="font-editorial text-base font-bold text-charcoal">Simple Customization</h3>
+<p class="text-xs text-muted-stone mt-1">Preview designs, approve mockups, and place orders without the complexity.</p>
+</div>
+</div>
+<div class="py-5 flex items-start space-x-6">
+<span class="font-editorial text-lg font-bold text-coral-accent">03</span>
+<div>
+<h3 class="font-editorial text-base font-bold text-charcoal">From Idea to Delivery</h3>
+<p class="text-xs text-muted-stone mt-1">Expert support from the first concept through production and global delivery.</p>
+</div>
+</div>
+</div>
+<!-- Discover Button -->
+<div>
+<button class="px-7 py-3.5 bg-charcoal text-alabaster text-xs font-semibold uppercase tracking-wider rounded hover:bg-coral-accent transition-colors flex items-center" onclick="toggleSalesModal(true)">
+<span>Discover Daremark</span>
+<svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section02AboutDaremark -->
+<!-- BEGIN: Section04BuiltForYourBusiness -->
+<section class="py-24 bg-alabaster border-b border-hairline">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left: Statement -->
+<div class="lg:col-span-5 space-y-6">
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">04 / BUILT FOR YOUR BUSINESS</span>
+<h2 class="font-editorial text-4xl sm:text-5xl font-bold tracking-tight text-charcoal leading-[1.05]">
+            Different businesses. <br/>
+<span class="italic font-light">Same standard.</span>
+</h2>
+<p class="text-charcoal/80 text-sm leading-relaxed max-w-md">
+            Welcome kits, corporate merchandise and branded essentials thoughtfully made for every kind of business.
+          </p>
+<div>
+<button class="px-6 py-3 bg-charcoal text-alabaster text-xs font-semibold uppercase tracking-wider rounded hover:bg-coral-accent transition-colors" onclick="toggleSalesModal(true)">
+              Talk to Daremark →
+            </button>
+</div>
+</div>
+<!-- Right: 3x3 Architectural Sector Matrix -->
+<div class="lg:col-span-7">
+<div class="grid grid-cols-3 gap-px bg-hairline border border-hairline rounded overflow-hidden shadow-sm">
+<!-- Cell 1 (Active / Dark Card) -->
+<div class="bg-charcoal text-alabaster p-6 sm:p-8 flex flex-col justify-between aspect-square group cursor-pointer">
+<span class="text-[10px] font-mono text-coral-accent">01 //</span>
+<div class="flex items-center justify-between">
+<span class="font-editorial text-sm sm:text-base font-bold">Technology</span>
+<span class="text-coral-accent text-xs">→</span>
+</div>
+</div>
+<!-- Cell 2 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">02 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Education</span>
+</div>
+<!-- Cell 3 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">03 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Hospitality</span>
+</div>
+<!-- Cell 4 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">04 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Startups</span>
+</div>
+<!-- Cell 5 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">05 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Real Estate</span>
+</div>
+<!-- Cell 6 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">06 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Healthcare</span>
+</div>
+<!-- Cell 7 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">07 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Finance</span>
+</div>
+<!-- Cell 8 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">08 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Agencies</span>
+</div>
+<!-- Cell 9 -->
+<div class="bg-white hover:bg-stone-50 p-6 sm:p-8 flex flex-col justify-between aspect-square transition-colors cursor-pointer">
+<span class="text-[10px] font-mono text-muted-stone">09 //</span>
+<span class="font-editorial text-sm sm:text-base font-semibold text-charcoal">Events</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section04BuiltForYourBusiness -->
+<!-- BEGIN: ProductMerchandisingShowcase -->
+<section class="py-24 bg-white border-b border-hairline" id="merchandise-grid">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- 3-Column Studio Showcase Architecture -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Column 1: BEST SELLING PRODUCTS -->
+<div class="border border-hairline rounded-lg p-6 bg-alabaster/30">
+<div class="flex items-center justify-between pb-4 border-b border-hairline mb-6">
+<h3 class="font-editorial text-base font-bold uppercase tracking-wider text-charcoal">Best Selling</h3>
+<span class="text-[10px] font-mono text-coral-accent font-semibold">01 · CURATED</span>
+</div>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Vacuum bottle DUAL" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAobdvmaO_2v5jv4jW3GkQuB0KtYq82f_FJhiU9BG0tKRUcaiBrtpTjQT_u3dbg7oH9b_gypgWILrUYceAeV3MQX2hcPOhogI0MgDRhYcobeaiCvKcizWfxF20iff3NSbUE6NwF8q-VHDepSQgn-8KRTwewT_6iFrfQF5VlfzLOyulSgJ1bpaUIC0p2ckZPWdezDhn6HozSiJF-xfeecSerz_kr7kMbZjdIfMgjTGk"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Vacuum bottle DUAL 600 ml</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 11.43 €</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Laptop backpack KIP" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvTcvBii3w9xlmq_fhjub71Vs3mL-pJkI6B9h4Nmchczt6sJvV11bp77D_pzQV09VcU_PD1hrBKvJx0v6fy-LMWrY7-1abQthH_unQ30g6-TphzQZ6RZs4TPh4DWFadyea7U0xVV5FaW6aJf-vVrY-YyqWTaA8jwWU0PDCII_9pe4hqjERk6ke5GWs0GxRHBCCfZCRrGxnrQPAT3okzaVVT6DU-DDljUu4XLgOGMs"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Laptop backpack KIP</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 14.90 €</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="RPET Commuter Backpack" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8xDx_HYFZirX0O3Aj_OQ7F2a8TXGLNsTeB4uguB6hGKH3q5qEYMoJgPDR6EhqPN0wTSV66r469C_8vmXwB9ezMtoog-eVTsd50QhYdAAR-bXG3MbXebb6f_lD60WwoXoXBmep7yCDFanzIKkh_lT4gF5dqh_hKoKJXxhseT3pk2prn-SN0ryeOYJVuRJ4DCltWSEdWu4JsCyvfYWjV1aYUO83_pd6kh8KrI7fsq0"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">RPET Commuter Backpack</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 17.56 €</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Cotton Bucket Hat" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuovdYDFG3ptKen6SFWm7Wkt79aGfQmlpTSkC4G9ezqEgKkizWppb_GxBkHjKnQrs5a18pWiZgHczkT5_k68Vdo-t0db2IS5aOTa7h9grrrLF72ExEOlc4t8PSBrgThb2k5uQct3sjSGVWaV55ztuOoSVj7GtFvojsazEKYREgNENP2QMkFnM21enBI45h2EHa0SsR2qVsEmtxkrFDES7z9_Qiz151HlbtNW5Pc6U"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Cotton Bucket Hat</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 3.65 €</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2: LATEST PRODUCTS -->
+<div class="border border-hairline rounded-lg p-6 bg-alabaster/30">
+<div class="flex items-center justify-between pb-4 border-b border-hairline mb-6">
+<h3 class="font-editorial text-base font-bold uppercase tracking-wider text-charcoal">Latest Products</h3>
+<span class="text-[10px] font-mono text-coral-accent font-semibold">02 · NEW RELEASES</span>
+</div>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Premium Canvas Weekender Bag" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOVWWt6WfdrihZzIHeR2C3rq2msg35iSd42BWczsHDrXaHOJvyoljIcOvO5GWMiaybKCb8WVFP25JFB3vrnlHTb41581ysZYdQj33uB97R41JDeDUhAz_lw7ANYJ-UzQRahFNnpM8_Fkx_kj8iAjVme8Xrct4ZhDiKtYO9VundqJn6xJB6Y7uWys71Jgr6Sbxnh9eqeOsHe6bFxwXZzFElN-aimpSyWNbjx2R53JE"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Premium Canvas Weekender Bag</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 4.63 €</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Cotton Bucket Hat" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNcXAG-L7lALgjelpfEAsc161InF7mksn9jNjq2Yh-9NByJLKhM1-Du6casFzHEmkS5F7DJU4tTZk7oOAUTrZVftyOqYo8h7YBYnXz_E-eaXGnw5lYiZBYrNJvdWFhYcz5ajwv7MZrq8tu4vY_vTQWGseOfmLCplAM9npXdt0j0qfdPR8fM8auVG98IgG90yQB7Wr0fR6kxk2nvdnYZMM8qwrolNBpUXve3kXaiWo"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Cotton Bucket Hat</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 3.65 €</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Zip-Up Jacket" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZF8OtXApWOkpxIn_RnQbl8OXYfLkhbA7CPVNeauMNnAO8d0oYqWGvYGt5RBJG0RCnEXXhDK_mnOnZlB9zTyvWE6Q2lZWEuXYekgsvRD3IMk-9aLFUenx7F9GkPYLXHg_LPi4-6fTWM-eQRuJcWpdUeQK_l-67cEqoMvJdIYj-Mr0t3RtdTKhW-L2lU7Hlf2ouKeEIIys3pTAleyIMomwBnYkp84FpgmtiZRXDshc"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Zip-Up Jacket</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 28.35 €</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Zip Hoodie" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI1Q14mVBggeK01QGHOeeuaapR8ibMbZ1PbnuLMcpYnZvSMzI4-4KDKVM28M6IdDPsbAjIlSzvLpCw1sqBtFwoNVyX2w6kGtC2Y7xpNnEP1Me6b-lgi6ey8z5GADL_ZmR4n1qYpA75yJAh-C7wGel9VELpQAzPRCA5A5rPWvbQws6WGvaQyxl54MVTRGQjiO5yKnyDda1K_K4oW6gu1RNwsZsb-bls0DW7Tj-rUsY"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Zip Hoodie</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 19.28 €</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 3: TOP RATED PRODUCTS -->
+<div class="border border-hairline rounded-lg p-6 bg-alabaster/30">
+<div class="flex items-center justify-between pb-4 border-b border-hairline mb-6">
+<h3 class="font-editorial text-base font-bold uppercase tracking-wider text-charcoal">Top Rated</h3>
+<span class="text-[10px] font-mono text-coral-accent font-semibold">03 · VERIFIED RATINGS</span>
+</div>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Premium Canvas Tote Bag" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRQkkhU0lhaZHF51REm3QO-vlHN_H7miSFWPoNgf_vIHl3yupaQtvFGVp3jVyWEf-lJxxoa5G9WV_iX5qc4IVVoQJQ1xJSPC2YQYq-BltgtfYCfsy4-PhuPr5LTvpxDE-9I-dVh8jCN0MMw7rQgnIW79WtFhRYwTbIWhRCw6rTJE1YPwcKwF-fFOhu2mlNOWmtTOXw_6p8ydvGjXQmVQOphYg5X4YH0RdwF8eosfw"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Premium Canvas Tote Bag</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 2.81 €</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Drawstring Bag" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYfTRAyMbypX4Q6HSvQZawW9pwS10z_PmaUK2dDpfNyDz75g5_BEKPgXca7w7D8LpldYN0miao8DDOjHWA1C6t2ly8y2l6ku39PGEcMF83EsfFz6ciqAbuTS0yZ6Mw6d-zRnmAGNoFHs6AtVLluyRa9Q0FGlmnXa8XXjKLSgcGQHeygbiFilTr0SfoQiYYfIgNHw5yvdHvXBH2J_HYLEVaXxAsOgPFSieOzOWV91I"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Drawstring Bag</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 2.56 €</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Premium Backpack" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDATyCkbBdOzxwU0OMCpj2CM0xuL-xYxUWm99OZnd-qtalJU21YhYY7CuuhFY6ExjSvc2iiCrBdiq8u4EJipZ0J3FNo8cJ1FBWpi-lfFETmh2Nhie72yWRnPBsizEoAlDHqRzTxUF8KIyVGiesjSotkDgy_gV9XyA5btvcwKiYTgvT110l7nbCHtD2_mndxZ97r8SPlkOjS2RpSC43DTaiz798DxFJu2LdHeErDVG0"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Premium Backpack</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 14.38 €</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center space-x-4 bg-white p-3 rounded border border-hairline/80 hover:border-charcoal transition-colors">
+<img alt="Half-Zip Sweatshirt" class="w-14 h-14 object-cover rounded bg-stone-100 flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFefnd7l5Z0c1yPtaEY3XYJ1HOxjRD70783uVbbdkLdZi3wCj1OPvXMcRGHnuUYIpQwP6vrItu8DYSjgTOi-AvsaXcSsMzEeLVbDMomCtjSctEuK_WR9E5q2ECcmuKgjQEmekXQt7tZ25CjcLpuIrReCmZl-FUa_HSoVBO-3IyLMJ8Vjj9fWk8u0cJDZLL_M73W-SDhToSc8EO5pH1ig3-an7pZHwL0fXlcdmEicI"/>
+<div class="flex-1 min-w-0">
+<p class="font-editorial text-xs font-bold text-charcoal truncate">Half-Zip Sweatshirt</p>
+<p class="text-[11px] text-coral-accent font-semibold mt-0.5">Starting from 18.21 €</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ProductMerchandisingShowcase -->
+<!-- BEGIN: Section06SimpleProcess -->
+<section class="py-24 bg-alabaster border-b border-hairline">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Top Title + Action -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+<div>
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">06 / SIMPLE PROCESS</span>
+<h2 class="font-editorial text-4xl sm:text-6xl font-bold tracking-tight text-charcoal mt-1">
+            From brief <br/><span class="italic font-light">to doorstep.</span>
+</h2>
+</div>
+<div class="mt-4 md:mt-0 text-left md:text-right">
+<p class="text-xs text-muted-stone max-w-xs mb-3">At Daremark, it's simple, scalable, and seamless — from your first idea to final delivery.</p>
+<button class="inline-flex items-center px-4 py-2 bg-charcoal text-alabaster text-xs font-semibold uppercase tracking-wider rounded hover:bg-coral-accent transition-colors" onclick="toggleSalesModal(true)">
+            Talk to Daremark →
+          </button>
+</div>
+</div>
+<!-- 4-Step Progression Grid with Ghost Numbers -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+<!-- Step 1 -->
+<div class="relative bg-white p-8 rounded-lg border border-hairline flex flex-col justify-between h-72">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-muted-stone">
+<span>PHASE // 01</span>
+<span class="w-2 h-2 rounded-full bg-coral-accent"></span>
+</div>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-4 uppercase">Kick Off Your Project</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Share your goals — from onboarding kits to trade show handouts and campaign merch.
+            </p>
+</div>
+<div class="ghost-num text-6xl md:text-7xl font-bold text-hairline self-end select-none">
+            01
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="relative bg-white p-8 rounded-lg border border-hairline flex flex-col justify-between h-72">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-muted-stone">
+<span>PHASE // 02</span>
+<span class="w-2 h-2 rounded-full bg-hairline"></span>
+</div>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-4 uppercase">Design It Your Way</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Choose products and colors, upload artwork, and preview mockups that define your identity.
+            </p>
+</div>
+<div class="ghost-num text-6xl md:text-7xl font-bold text-hairline self-end select-none">
+            02
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="relative bg-white p-8 rounded-lg border border-hairline flex flex-col justify-between h-72">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-muted-stone">
+<span>PHASE // 03</span>
+<span class="w-2 h-2 rounded-full bg-hairline"></span>
+</div>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-4 uppercase">Approve &amp; Launch</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Once you love the designs, we handle production with precision, color consistency, and care.
+            </p>
+</div>
+<div class="ghost-num text-6xl md:text-7xl font-bold text-hairline self-end select-none">
+            03
+          </div>
+</div>
+<!-- Step 4 -->
+<div class="relative bg-white p-8 rounded-lg border border-hairline flex flex-col justify-between h-72">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-coral-accent">
+<span>PHASE // 04</span>
+<span class="w-2 h-2 rounded-full bg-coral-accent animate-pulse"></span>
+</div>
+<h3 class="font-editorial text-lg font-bold text-charcoal mt-4 uppercase">Delivered &amp; Remembered</h3>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              We ship globally so your branded items arrive on time and leave a lasting positive impact.
+            </p>
+</div>
+<div class="ghost-num text-6xl md:text-7xl font-bold text-coral-accent/20 self-end select-none">
+            04
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section06SimpleProcess -->
+<!-- BEGIN: Section05WhyDaremark -->
+<section class="py-24 bg-white border-b border-hairline">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Split Heading -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16">
+<div class="lg:col-span-6">
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">05 / WHY DAREMARK</span>
+<h2 class="font-editorial text-4xl sm:text-5xl font-bold tracking-tight text-charcoal mt-2">
+            Built differently. <br/><span class="italic font-light">Made with purpose.</span>
+</h2>
+</div>
+<div class="lg:col-span-6 space-y-4 lg:pt-4">
+<p class="text-charcoal/80 text-base leading-relaxed">
+            Because how you show up matters. We amplify bold brands with merchandise that reflects your pace, standards, and style.
+          </p>
+<div>
+<button class="px-5 py-2.5 bg-charcoal text-alabaster text-xs font-semibold uppercase tracking-wider rounded hover:bg-coral-accent transition-colors" onclick="toggleSalesModal(true)">
+              Talk to Daremark
+            </button>
+</div>
+</div>
+</div>
+<!-- 4 Bento Cards Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Bento 1 -->
+<div class="p-8 border border-hairline rounded-lg bg-alabaster/40 hover:border-charcoal transition-all flex flex-col justify-between h-64">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-muted-stone">
+<span>01 // PRINCIPLE</span>
+<span class="text-coral-accent">↙</span>
+</div>
+<p class="font-mono text-2xl font-bold tracking-tight text-charcoal mt-4">AGILE</p>
+<h4 class="font-editorial text-base font-bold text-charcoal mt-2">We Keep It Agile</h4>
+<p class="text-xs text-muted-stone mt-2 leading-relaxed">
+              Small-batch flexibility lets you test, adapt, and grow without heavy overhead.
+            </p>
+</div>
+</div>
+<!-- Bento 2 -->
+<div class="p-8 border border-coral-accent/30 rounded-lg bg-coral-accent/5 hover:border-coral-accent transition-all flex flex-col justify-between h-64">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-coral-accent">
+<span>02 // FREEDOM</span>
+<span>↗</span>
+</div>
+<p class="font-mono text-2xl font-bold tracking-tight text-coral-accent mt-4">CONTROL</p>
+<h4 class="font-editorial text-base font-bold text-charcoal mt-2">We Keep You in Control</h4>
+<p class="text-xs text-charcoal/80 mt-2 leading-relaxed">
+              Creative freedom on our platform — or let our design team handle the heavy lifting.
+            </p>
+</div>
+</div>
+<!-- Bento 3 (Warm Solid) -->
+<div class="p-8 rounded-lg bg-amber-500 text-charcoal flex flex-col justify-between h-64 shadow-sm">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-charcoal/70">
+<span>03 // SPEED</span>
+<span>→</span>
+</div>
+<h4 class="font-editorial text-xl font-bold text-charcoal mt-6">We Move Fast</h4>
+<p class="text-xs text-charcoal/90 mt-3 leading-relaxed">
+              Quick turnarounds with zero shortcuts — quality finishes on every product.
+            </p>
+</div>
+</div>
+<!-- Bento 4 -->
+<div class="p-8 border border-hairline rounded-lg bg-stone-100 hover:border-charcoal transition-all flex flex-col justify-between h-64">
+<div>
+<div class="flex items-center justify-between text-xs font-mono text-muted-stone">
+<span>04 // DETAIL</span>
+<span>♦</span>
+</div>
+<h4 class="font-editorial text-xl font-bold text-charcoal mt-6">We Build with Care</h4>
+<p class="text-xs text-muted-stone mt-3 leading-relaxed">
+              Every item is selected and finished with attention that matches your own brand standards.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section05WhyDaremark -->
+<!-- BEGIN: Section09ManifestoCulture -->
+<section class="py-24 bg-alabaster border-b border-hairline" id="culture">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Headline Manifesto -->
+<div class="mb-14">
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">09 / ABOUT DAREMARK</span>
+<h2 class="font-editorial text-4xl sm:text-6xl font-bold tracking-tight text-charcoal mt-2">
+          A merchandise <br/><span class="italic font-light">studio for culture.</span>
+</h2>
+<p class="text-charcoal/80 text-sm max-w-2xl mt-4 leading-relaxed">
+          We started Daremark because the things companies give away should not feel disposable. Today, we work with the people shaping what is next — founders, culture teams, producers, and brand leaders — to turn a mark into something tangible.
+        </p>
+</div>
+<!-- Studio Composition Mosaic with Crimson/Coral Statement Block -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<!-- Imagery Left -->
+<div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="aspect-[4/5] bg-white rounded-lg overflow-hidden border border-hairline">
+<img alt="Daremark Organic Merchandise Collection" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2CvHPOjU7tHleZNdN_L5zWSJtkWcoVxP6F5J4Jq27j4DVq03Eakl_XM4xlG_8rDwZeQRAs69rnutdteZkDxz0cpnWuRywgcEx93M_kgHj38ne7EDi_jzfHMlFjVE8HVAB-kdSuTT0zOPxiBoRs2X5EjRWMEPpep5LLwHPnHInt35vAb6NrYXxlNh9PNkXbjfRBPlXyLa93QK8g1IZI2FrjWFf1m3sGB0llIXV8tU"/>
+</div>
+<div class="aspect-[4/5] bg-white rounded-lg overflow-hidden border border-hairline">
+<img alt="Daremark Sustainable Blanks and Packaging" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCkmaTK5zDuO7KpSY_V77DrMHi2ydkwTNslzm863htPCiWcHJKZvyRQouBQHcm4_fLjvCpSDRg528kwkAT-qCQH5SE2H5Mq4lqXL7CiQmhHudUJW9VbJx0FxOEr-vatxiNPOOg7Gm3GSrLNNMPlz0BY5FHbY1knLmobdv_Yy0lKHSxUiB7WZ5R7EMaL4Gqws7ijULx84XkMwe5adDC5bQ7t31pg7yMvDVI5x0-JKg"/>
+</div>
+</div>
+<!-- High-Contrast Accent Banner Right -->
+<div class="lg:col-span-4 bg-[#B91C1C] text-white p-8 sm:p-10 rounded-lg flex flex-col justify-between relative overflow-hidden">
+<div class="space-y-4 relative z-10">
+<span class="text-[10px] font-mono uppercase tracking-widest text-white/70">A Studio Premise</span>
+<div class="w-10 h-px bg-white/40"></div>
+</div>
+<div class="relative z-10 pt-16">
+<p class="font-editorial text-2xl sm:text-3xl font-bold leading-tight">
+              Your brand is felt <br/>before it is read.
+            </p>
+<p class="text-xs text-white/80 mt-4 leading-relaxed">
+              Every fiber weight, zipper pull, and debossed texture speaks before a word is spoken.
+            </p>
+</div>
+<!-- Decorative Large Watermark -->
+<div class="absolute -bottom-10 -right-10 text-[120px] font-black text-white/10 select-none pointer-events-none font-editorial">
+            D.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Section09ManifestoCulture -->
+<!-- BEGIN: LatestJournalNews -->
+<section class="py-24 bg-white border-b border-hairline">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Section Header -->
+<div class="text-center max-w-xl mx-auto mb-16">
+<span class="text-xs font-bold tracking-widest uppercase text-coral-accent">LATEST NEWS</span>
+<h2 class="font-editorial text-3xl sm:text-4xl font-bold tracking-tight text-charcoal mt-1">
+          Insights from the studio.
+        </h2>
+<p class="text-muted-stone text-xs mt-2">Guides on merch strategy, fabric selections, and modern corporate gifting.</p>
+</div>
+<!-- 4 Article Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Post 1 -->
+<article class="group border border-hairline rounded-lg overflow-hidden bg-alabaster/20 hover:border-charcoal transition-all">
+<div class="aspect-[16/10] overflow-hidden bg-stone-100">
+<img alt="Event Merchandise Checklist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4HwnUJ45K2LDmJ9ZEZqeXVZRvjgwccNepjUbfIt1Cbhe3L9NPQaK7NuMl0fHYG2TwEBQ5yDf_-wwLbHrnHSAJewCWmGh3hXIy7FMkvvrLgC1VeEJ4N8KTUylvXpsRZQECTaHg5ebe28mEGV_teCz27twgB0p9EJ3ts9n0EkRJLZF4D_H9b-qHux_grmKqK3wPsqZE6EaGVXhiAAWkPfSO3ayGQGmwxGcbCsvRcxI"/>
+</div>
+<div class="p-5">
+<span class="text-[10px] font-mono uppercase text-coral-accent">Guide · 4 Min Read</span>
+<h3 class="font-editorial text-sm font-bold text-charcoal mt-2 group-hover:text-coral-accent transition-colors leading-snug">
+              Event Merchandise Order Checklist for Company Teams
+            </h3>
+<p class="text-xs text-muted-stone mt-2 line-clamp-3 leading-relaxed">
+              Event merchandise is easier to order when the team agrees on the audience, quantity, artwork, and arrival plan before...
+            </p>
+</div>
+</article>
+<!-- Post 2 -->
+<article class="group border border-hairline rounded-lg overflow-hidden bg-alabaster/20 hover:border-charcoal transition-all">
+<div class="aspect-[16/10] overflow-hidden bg-stone-100">
+<img alt="Custom Sports T-Shirts" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAsykX1t2W9x0OpcbXTpgvNPhs2Oe3sWg1TZppNcqIPaUoRz3pHFTXqhulDJNq1GJTMnP4E55qrAxhBqmXAUbNM1B11igSKGwp4Crcm2egcuKc303JA8yDdaHXWby8Hyj1QnKCwlxF4gpbk1HoJ8w-A6d4nI4b4lg8iGFzwHtSphyrzDvwT_X0q4-brHyOLaNjbKai0aWZroxnf-SS62sArhqEjfwQ9sPaHp7nDyw"/>
+</div>
+<div class="p-5">
+<span class="text-[10px] font-mono uppercase text-coral-accent">Apparel · 3 Min Read</span>
+<h3 class="font-editorial text-sm font-bold text-charcoal mt-2 group-hover:text-coral-accent transition-colors leading-snug">
+              Custom Sports T-Shirts for Company Fitness Events
+            </h3>
+<p class="text-xs text-muted-stone mt-2 line-clamp-3 leading-relaxed">
+              Custom sports T-shirts should be chosen for the activity, participant fit, and decoration rather than treated as standard...
+            </p>
+</div>
+</article>
+<!-- Post 3 -->
+<article class="group border border-hairline rounded-lg overflow-hidden bg-alabaster/20 hover:border-charcoal transition-all">
+<div class="aspect-[16/10] overflow-hidden bg-stone-100">
+<img alt="Branded Keyrings" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYkXbdLYBllzRQ_GMXV4N7nAl2d-oCaJkgq8gkHPe6Xmthgy8vd-I8pouhNQu9Vbe_I3gS8q0bZrK3zENBTE9YtE1PZJbnANUur81Bz2Pgf1gyRCoxN4DkcBgfLIEdnDN1Ze-SWDVRFJXXq3m0AuItDXTWoq42wF_u9yGAHwq9tlwGa_KfwQQvH4U7wOfK_m-cukBnLrgmk4y-T_bEnDb0V7Fs5WPZSXL-riToxhI"/>
+</div>
+<div class="p-5">
+<span class="text-[10px] font-mono uppercase text-coral-accent">Accessories · 5 Min Read</span>
+<h3 class="font-editorial text-sm font-bold text-charcoal mt-2 group-hover:text-coral-accent transition-colors leading-snug">
+              Branded Keyrings for Company Events and Everyday Use
+            </h3>
+<p class="text-xs text-muted-stone mt-2 line-clamp-3 leading-relaxed">
+              Branded keyrings work best when the product is comfortable to carry, and the mark remains readable on a small surface...
+            </p>
+</div>
+</article>
+<!-- Post 4 -->
+<article class="group border border-hairline rounded-lg overflow-hidden bg-alabaster/20 hover:border-charcoal transition-all">
+<div class="aspect-[16/10] overflow-hidden bg-stone-100">
+<img alt="Corporate Travel Accessories" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM-L5FxZz_AGyMt5P40IHEs_9Ku0d3fVWsXqLc7UKUHqKWPZgrnWnYhTeOMlw5VkRV2e45D45lU89rKI2O4vx3pgLkLmz_xfoozJgtxkNtOgBslN1Q3R74hCsgSbzDPnEB8rZ4lNR2SCobLDvdHRsK-FdGi2z1iKOgiN14eNdrG82T_hFRJPYKclzV9wF_paHg-f4Uli8gSg8ifAEL-gFFTELIDsN6Fc8Uh03db_k"/>
+</div>
+<div class="p-5">
+<span class="text-[10px] font-mono uppercase text-coral-accent">Corporate Travel · 4 Min Read</span>
+<h3 class="font-editorial text-sm font-bold text-charcoal mt-2 group-hover:text-coral-accent transition-colors leading-snug">
+              Corporate Travel Accessories for Business Trips
+            </h3>
+<p class="text-xs text-muted-stone mt-2 line-clamp-3 leading-relaxed">
+              Corporate travel accessories are most useful when they solve a small problem on a real journey. Start with how employ...
+            </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- END: LatestJournalNews -->
+<!-- BEGIN: MainFooter -->
+<footer class="bg-alabaster border-t border-hairline pt-20 pb-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-hairline">
+<!-- Studio Brand Info -->
+<div class="lg:col-span-4 space-y-4">
+<span class="font-editorial text-2xl font-bold tracking-tight text-charcoal">
+            DAREMARK<span class="text-coral-accent">.</span>
+</span>
+<p class="text-xs text-muted-stone leading-relaxed max-w-sm">
+            Daremark UG · Berlin, Germany. Studio-quality personalized merchandise and durable company gifts across Europe.
+          </p>
+<div class="pt-2 text-xs space-y-1 text-charcoal/80">
+<p class="flex items-center space-x-2">
+<span class="font-mono text-[10px] text-muted-stone uppercase">Email:</span>
+<a class="hover:text-coral-accent transition-colors underline" href="mailto:info@daremark.de">info@daremark.de</a>
+</p>
+<p class="flex items-center space-x-2">
+<span class="font-mono text-[10px] text-muted-stone uppercase">Tel:</span>
+<a class="hover:text-coral-accent transition-colors" href="tel:+491773399807">+49 177 3399807</a>
+</p>
+</div>
+<!-- Social Icons -->
+<div class="flex items-center space-x-3 pt-3">
+<a aria-label="LinkedIn" class="w-8 h-8 rounded-full border border-hairline flex items-center justify-center hover:border-charcoal transition-colors text-xs" href="#">in</a>
+<a aria-label="Instagram" class="w-8 h-8 rounded-full border border-hairline flex items-center justify-center hover:border-charcoal transition-colors text-xs" href="#">ig</a>
+<a aria-label="Facebook" class="w-8 h-8 rounded-full border border-hairline flex items-center justify-center hover:border-charcoal transition-colors text-xs" href="#">fb</a>
+</div>
+</div>
+<!-- Categories Link Column -->
+<div class="lg:col-span-2">
+<h4 class="font-editorial text-xs font-bold uppercase tracking-wider text-charcoal mb-4">Categories</h4>
+<ul class="space-y-2 text-xs text-muted-stone">
+<li><a class="hover:text-charcoal transition-colors" href="#">Gift &amp; Event Packs</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Apparels</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Bags &amp; Carriers</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Drinkware &amp; Sips</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Work &amp; Tech Essentials</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Eco-Forward Collection</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Accessories &amp; Extras</a></li>
+</ul>
+</div>
+<!-- Quick Links Column -->
+<div class="lg:col-span-2">
+<h4 class="font-editorial text-xs font-bold uppercase tracking-wider text-charcoal mb-4">Quick Links</h4>
+<ul class="space-y-2 text-xs text-muted-stone">
+<li><a class="hover:text-charcoal transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Blog &amp; Guides</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Sustainability Code</a></li>
+</ul>
+</div>
+<!-- Legal Column -->
+<div class="lg:col-span-2">
+<h4 class="font-editorial text-xs font-bold uppercase tracking-wider text-charcoal mb-4">Legal</h4>
+<ul class="space-y-2 text-xs text-muted-stone">
+<li><a class="hover:text-charcoal transition-colors" href="#">Terms &amp; Conditions</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Returns &amp; Exchanges</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Shipping &amp; Delivery</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Cookie Policy</a></li>
+<li><a class="hover:text-charcoal transition-colors" href="#">Imprint</a></li>
+</ul>
+</div>
+<!-- Studio Map Preview Card -->
+<div class="lg:col-span-2">
+<h4 class="font-editorial text-xs font-bold uppercase tracking-wider text-charcoal mb-4">Our Location</h4>
+<div class="border border-hairline rounded p-2 bg-white">
+<div class="aspect-square bg-stone-200 rounded relative overflow-hidden flex items-center justify-center">
+<!-- Map Graphic Placeholder Simulation -->
+<div class="text-center p-3">
+<span class="text-coral-accent text-lg block">◉</span>
+<span class="text-[10px] font-mono text-charcoal font-semibold uppercase block mt-1">Berlin Mitte</span>
+<span class="text-[9px] text-muted-stone block">Germany</span>
+</div>
+</div>
+<a class="mt-2 block text-center text-[10px] font-mono uppercase text-coral-accent hover:underline" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+              Open in Maps →
+            </a>
+</div>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted-stone">
+<p>© Daremark UG 2026. All Rights Reserved. Engineered for Europe.</p>
+<button class="mt-4 sm:mt-0 flex items-center space-x-1 hover:text-charcoal transition-colors font-mono text-[11px] uppercase" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span>Back to Top</span>
+<span>↑</span>
+</button>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+<!-- BEGIN: SalesInquiryModal -->
+<div aria-labelledby="modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden" id="sales-modal" role="dialog">
+<!-- Backdrop Overlay -->
+<div class="fixed inset-0 bg-charcoal/70 backdrop-blur-sm transition-opacity" onclick="toggleSalesModal(false)"></div>
+<!-- Modal Dialog Center -->
+<div class="fixed inset-0 z-10 overflow-y-auto">
+<div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0">
+<div class="relative transform overflow-hidden rounded-lg bg-white text-left shadow-2xl transition-all sm:my-8 sm:w-full sm:max-w-lg border border-hairline p-6 sm:p-8">
+<div class="flex items-center justify-between pb-4 border-b border-hairline">
+<div>
+<span class="text-[10px] font-mono uppercase tracking-widest text-coral-accent">Daremark Concierge</span>
+<h3 class="font-editorial text-2xl font-bold text-charcoal" id="modal-title">Talk to Daremark Sales</h3>
+</div>
+<button class="text-charcoal/50 hover:text-charcoal text-2xl leading-none" onclick="toggleSalesModal(false)">×</button>
+</div>
+<form class="mt-6 space-y-4" onsubmit="handleFormSubmit(event)">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1">Your Name</label>
+<input class="w-full text-xs rounded border border-hairline px-3 py-2 focus:border-charcoal focus:ring-0" placeholder="Elena Schmidt" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1">Work Email *</label>
+<input class="w-full text-xs rounded border border-hairline px-3 py-2 focus:border-charcoal focus:ring-0" placeholder="elena@company.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1">Company / Brand</label>
+<input class="w-full text-xs rounded border border-hairline px-3 py-2 focus:border-charcoal focus:ring-0" placeholder="Acme Studio" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1">Estimated Quantity</label>
+<select class="w-full text-xs rounded border border-hairline px-3 py-2 focus:border-charcoal focus:ring-0">
+<option>50 - 150 units</option>
+<option>150 - 500 units</option>
+<option>500 - 2,500 units</option>
+<option>2,500+ units (Enterprise)</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1">Project Brief / Products *</label>
+<textarea class="w-full text-xs rounded border border-hairline px-3 py-2 focus:border-charcoal focus:ring-0" placeholder="Tell us about the merch packages, target deadline, or customization requirements..." required="" rows="3"></textarea>
+</div>
+<div class="pt-2">
+<button class="w-full py-3 bg-coral-accent text-white text-xs font-bold uppercase tracking-wider rounded hover:bg-coral-hover transition-colors shadow" type="submit">
+                Submit Sales Inquiry
+              </button>
+<p class="text-[10px] text-muted-stone text-center mt-2">
+                Typical response time: under 2 business hours. NDA covered by default.
+              </p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- END: SalesInquiryModal -->
+<!-- BEGIN: InteractiveScripts -->
+<script data-purpose="modal-handlers">
+    // Toggle Sales Modal Visibility
+    function toggleSalesModal(show) {
+      const modal = document.getElementById('sales-modal');
+      if (show) {
+        modal.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      } else {
+        modal.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+    }
+
+    // Handle Form Submission Mock
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      alert('Thank you! Your project inquiry has been sent to our Berlin sales team.');
+      toggleSalesModal(false);
+    }
+  </script>
+<!-- END: InteractiveScripts -->
+</body></html>
